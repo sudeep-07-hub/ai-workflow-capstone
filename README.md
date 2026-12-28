@@ -200,9 +200,11 @@ Model artifacts (`models/`), logs (`logs/`) and the daily cache
   `/predict/<series>?date=`, unknown-series 404, `/train`, `/logfile`).
 * The monitoring script was run on the real `cs-production` data and wrote the
   metrics, figures and a `monitor` log event.
-* Docker is not installed in the authoring environment, so the image build was
-  not run locally; the commands in the Dockerfile are the locally verified
-  ones. The GitHub Actions workflow runs the same tests on every push/PR.
+* The Docker image was built and run locally (Colima + Docker engine on arm64):
+  `docker build -t aavail-capstone .` succeeded, the container's `/health`
+  healthcheck reached `healthy`, `/predict` answered for all countries and a
+  single country, and `docker run --rm aavail-capstone ./run_tests.sh` passed
+  72 tests. The GitHub Actions workflow runs the same tests on every push/PR.
 
 ## License
 

@@ -178,12 +178,17 @@ docker run --rm aavail-capstone python -m pytest -q tests
 `.dockerignore` keeps `.git`, virtualenvs, local `models/`, `logs/`, caches and
 test outputs out of the build context.
 
-**Verification note.** Docker is not installed in the authoring environment, so
-the image build itself was not executed locally; the Dockerfile was written
-against the commands that are verified locally (`python -m aavail.ingestion`,
-`python scripts/train_models.py`, `python -m aavail.api`, `pytest -q tests`).
-The GitHub Actions workflow runs the same test suite on every push/PR in a
-clean environment.
+**Verification.** The image was built and exercised on macOS (arm64) with
+Colima + Docker: `docker build -t aavail-capstone .` succeeded (1.05 GB image,
+models trained during the build); the container's `/health` HEALTHCHECK reached
+`healthy`; `GET /health` and `GET /predict` (all countries, a single country,
+unknown series → 404, `/logfile`) responded as documented; and
+`docker run --rm aavail-capstone ./run_tests.sh` reported **72 passed**.
+Build-time model selection can differ marginally across platform/library
+versions when candidate holdout scores are near-ties (for example Norway's
+random-forest vs gradient-boosting choice), which is expected for
+float-sensitive tree models. The GitHub Actions workflow runs the same test
+suite on every push/PR in a clean environment.
 
 ## 6. Post-production analysis: model performance vs the business metric
 

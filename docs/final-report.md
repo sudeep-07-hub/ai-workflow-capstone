@@ -107,10 +107,12 @@ date. This repository delivers the whole workflow:
 * **Docker:** `Dockerfile` (python:3.12-slim) installs dependencies, copies the
   repo (API, models code, tests, data), trains the 11 production models during
   the build, exposes `:5000` with a `/health` HEALTHCHECK, and runs
-  `python -m aavail.api`. `.dockerignore` trims the build context. GitHub
-  Actions runs the test suite on every push/PR (`.github/workflows/tests.yml`).
-  Docker is not installed in the authoring environment, so the image build was
-  not executed locally (stated in `docs/part3-production.md`).
+  `python -m aavail.api`. `.dockerignore` trims the build context. The image
+  was built and exercised locally via Colima: build succeeded, the container
+  healthcheck reached `healthy`, `/predict` answered for all countries and one
+  country, and the bundled `./run_tests.sh` passed 72 tests inside the image.
+  GitHub Actions runs the test suite on every push/PR
+  (`.github/workflows/tests.yml`).
 * **Post-production evaluation** on `cs-production` (2019-08-01 → 2019-12-06,
   99 fully observed forecast starts):
 
@@ -142,8 +144,9 @@ date. This repository delivers the whole workflow:
   the model cannot anticipate demand shifts such as the 2019 ramp.
 * The service has no authentication (internal tool) and no load-test harness;
   the brief's expected usage is a handful of managers.
-* The Docker image build and GitHub Actions run were not verified locally
-  (Docker absent); the same commands and tests are verified directly.
+* Docker verification ran in a local Colima VM on arm64; small platform/library
+  differences can flip a near-tie model selection at build time, so per-series
+  families in a fresh image may differ marginally from the reported local run.
 
 ## 6. Recommendations and next steps
 
