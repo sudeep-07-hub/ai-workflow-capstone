@@ -1,0 +1,671 @@
+{
+  "trained_at": "2026-12-28T16:19:35+00:00",
+  "model_version": "1.0",
+  "version_note": "AAVAIL 30-day-ahead monthly revenue forecaster",
+  "test": false,
+  "data_dir": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/cs-train",
+  "model_dir": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models",
+  "runtime": "000:00:11",
+  "series": {
+    "all": {
+      "model": "random_forest",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-all-1_0.joblib",
+      "train_rows": 492,
+      "train_start": "2018-02-26",
+      "train_end": "2019-07-02",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-04-04",
+        "end": "2019-07-02"
+      },
+      "validation": {
+        "rmse": 45533.99861234558,
+        "mae": 38777.923894117164,
+        "mape": 21.61592783693287,
+        "bias_pct": -18.230104153499486,
+        "n": 90,
+        "baseline_rmse": 28589.127474008812,
+        "baseline_mape": 13.539642362562299
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 82441.01570178044,
+          "mae": 73409.91436861224,
+          "mape": 40.252740648038404,
+          "bias_pct": -40.639103188289184,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 45533.99861234558,
+          "mae": 38777.923894117164,
+          "mape": 21.61592783693287,
+          "bias_pct": -18.230104153499486,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 54325.06420685345,
+          "mae": 46566.01652562589,
+          "mape": 25.585970333047587,
+          "bias_pct": -25.79302463659392,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 28589.127474008812,
+          "mae": 23869.5086,
+          "mape": 13.539642362562299,
+          "bias_pct": -4.122205747191603,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 52053.03343396186,
+          "mae": 45745.63034444445,
+          "mape": 25.511311079170145,
+          "bias_pct": -11.157842366283885,
+          "n": 90
+        }
+      }
+    },
+    "united_kingdom": {
+      "model": "random_forest",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-united_kingdom-1_0.joblib",
+      "train_rows": 492,
+      "train_start": "2018-02-26",
+      "train_end": "2019-07-02",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-04-04",
+        "end": "2019-07-02"
+      },
+      "validation": {
+        "rmse": 38626.49740044661,
+        "mae": 32827.77498282576,
+        "mape": 20.085961889291926,
+        "bias_pct": -19.245457356127915,
+        "n": 90,
+        "baseline_rmse": 26111.622918830293,
+        "baseline_mape": 12.667913628499027
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 78912.83039816449,
+          "mae": 71199.71973472528,
+          "mape": 43.469893393046775,
+          "bias_pct": -44.09596879163157,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 38626.49740044661,
+          "mae": 32827.77498282576,
+          "mape": 20.085961889291926,
+          "bias_pct": -19.245457356127915,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 47498.799693872505,
+          "mae": 42106.73861691931,
+          "mape": 25.63178939673591,
+          "bias_pct": -25.927734809733455,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 26111.622918830293,
+          "mae": 20407.113199999996,
+          "mape": 12.667913628499027,
+          "bias_pct": -6.335825585685593,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 55002.242008936555,
+          "mae": 49497.09805555555,
+          "mape": 30.579711951357353,
+          "bias_pct": -11.176504247315922,
+          "n": 90
+        }
+      }
+    },
+    "eire": {
+      "model": "gradient_boosting",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-eire-1_0.joblib",
+      "train_rows": 489,
+      "train_start": "2018-02-26",
+      "train_end": "2019-06-29",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-04-01",
+        "end": "2019-06-29"
+      },
+      "validation": {
+        "rmse": 2865.4576245904877,
+        "mae": 1888.5808249006986,
+        "mape": 44.57705855948943,
+        "bias_pct": -19.504313482486356,
+        "n": 90,
+        "baseline_rmse": 5415.701725654251,
+        "baseline_mape": 130.88889132250637
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 5161.612492650799,
+          "mae": 4120.833435042223,
+          "mape": 88.13653017251349,
+          "bias_pct": -86.57538148573549,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 3799.657606016453,
+          "mae": 2358.501942133966,
+          "mape": 39.86129839945275,
+          "bias_pct": -48.3507934909693,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 2865.4576245904877,
+          "mae": 1888.5808249006986,
+          "mape": 44.57705855948943,
+          "bias_pct": -19.504313482486356,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 5415.701725654251,
+          "mae": 4360.240333333333,
+          "mape": 130.88889132250637,
+          "bias_pct": -26.640705530673507,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 4212.596821706824,
+          "mae": 3362.6985555555557,
+          "mape": 93.87292759367163,
+          "bias_pct": -25.137791653642434,
+          "n": 90
+        }
+      }
+    },
+    "germany": {
+      "model": "ridge",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-germany-1_0.joblib",
+      "train_rows": 492,
+      "train_start": "2018-02-26",
+      "train_end": "2019-07-02",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-04-04",
+        "end": "2019-07-02"
+      },
+      "validation": {
+        "rmse": 604.2971682541403,
+        "mae": 519.0532757837711,
+        "mape": 18.172783070612397,
+        "bias_pct": -17.44000956362611,
+        "n": 90,
+        "baseline_rmse": 930.840456254454,
+        "baseline_mape": 29.256639926531953
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 604.2971682541403,
+          "mae": 519.0532757837711,
+          "mape": 18.172783070612397,
+          "bias_pct": -17.44000956362611,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 1334.381712624446,
+          "mae": 1145.3919697452056,
+          "mape": 44.52873973282449,
+          "bias_pct": 11.31581740564113,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 1102.0224827369423,
+          "mae": 959.2884145475648,
+          "mape": 36.67288049758421,
+          "bias_pct": 0.764182423947736,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 930.840456254454,
+          "mae": 775.1335555555554,
+          "mape": 29.256639926531953,
+          "bias_pct": -7.18822529709962,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 1480.1143942226822,
+          "mae": 1266.0590666666665,
+          "mape": 46.78852631384388,
+          "bias_pct": 4.939329704594958,
+          "n": 90
+        }
+      }
+    },
+    "france": {
+      "model": "random_forest",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-france-1_0.joblib",
+      "train_rows": 492,
+      "train_start": "2018-02-26",
+      "train_end": "2019-07-02",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-04-04",
+        "end": "2019-07-02"
+      },
+      "validation": {
+        "rmse": 542.4999206373677,
+        "mae": 435.80227285683407,
+        "mape": 21.49557675812719,
+        "bias_pct": -15.775824409484883,
+        "n": 90,
+        "baseline_rmse": 1276.5632162429108,
+        "baseline_mape": 62.349076288306605
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 1251.650788773686,
+          "mae": 922.0017118921659,
+          "mape": 46.51756564336665,
+          "bias_pct": -23.464475211491482,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 542.4999206373677,
+          "mae": 435.80227285683407,
+          "mape": 21.49557675812719,
+          "bias_pct": -15.775824409484883,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 1038.1032810269758,
+          "mae": 871.834785628602,
+          "mape": 46.42446586816803,
+          "bias_pct": 9.597647007082804,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 1276.5632162429108,
+          "mae": 1037.7153333333333,
+          "mape": 62.349076288306605,
+          "bias_pct": 30.19815298117365,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 1277.3948369200498,
+          "mae": 1062.5641111111113,
+          "mape": 53.468743365646866,
+          "bias_pct": -29.597619205315954,
+          "n": 90
+        }
+      }
+    },
+    "norway": {
+      "model": "random_forest",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-norway-1_0.joblib",
+      "train_rows": 474,
+      "train_start": "2018-03-04",
+      "train_end": "2019-06-20",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-03-23",
+        "end": "2019-06-20"
+      },
+      "validation": {
+        "rmse": 1341.0395577024162,
+        "mae": 709.3017261289194,
+        "mape": 99.50683806833308,
+        "bias_pct": -59.93053362444971,
+        "n": 90,
+        "baseline_rmse": 991.0192969194227,
+        "baseline_mape": 117.86903822334914
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 6411.311834610644,
+          "mae": 6156.598150028132,
+          "mape": 385.4506606268695,
+          "bias_pct": 1209.7925808224718,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 1341.0395577024162,
+          "mae": 709.3017261289194,
+          "mape": 99.50683806833308,
+          "bias_pct": -59.93053362444971,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 1410.2271631818774,
+          "mae": 751.1189663036686,
+          "mape": 90.5145847375707,
+          "bias_pct": -34.41807038083024,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 991.0192969194227,
+          "mae": 653.9582222222222,
+          "mape": 117.86903822334914,
+          "bias_pct": -66.18353026250892,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 991.0192969194227,
+          "mae": 653.9582222222222,
+          "mape": 117.86903822334914,
+          "bias_pct": -66.18353026250892,
+          "n": 90
+        }
+      }
+    },
+    "spain": {
+      "model": "ridge",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-spain-1_0.joblib",
+      "train_rows": 484,
+      "train_start": "2018-02-28",
+      "train_end": "2019-06-26",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-03-29",
+        "end": "2019-06-26"
+      },
+      "validation": {
+        "rmse": 423.1263740191471,
+        "mae": 362.2307151175562,
+        "mape": 72.44192548102342,
+        "bias_pct": -13.090693655752514,
+        "n": 90,
+        "baseline_rmse": 345.05557215066415,
+        "baseline_mape": 47.64607557357108
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 423.1263740191471,
+          "mae": 362.2307151175562,
+          "mape": 72.44192548102342,
+          "bias_pct": -13.090693655752514,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 1361.1271384404643,
+          "mae": 1096.619418902825,
+          "mape": 224.9928186925755,
+          "bias_pct": 57.568793882376234,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 1147.5009115454316,
+          "mae": 951.9036783360597,
+          "mape": 196.0984227404115,
+          "bias_pct": 41.50305754966838,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 345.05557215066415,
+          "mae": 279.21433333333334,
+          "mape": 47.64607557357108,
+          "bias_pct": -2.2958106146930732,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 514.0360419843037,
+          "mae": 423.3516666666666,
+          "mape": 67.46071667716393,
+          "bias_pct": -52.050245157171545,
+          "n": 90
+        }
+      }
+    },
+    "hong_kong": {
+      "model": "random_forest",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-hong_kong-1_0.joblib",
+      "train_rows": 309,
+      "train_start": "2018-07-17",
+      "train_end": "2019-05-21",
+      "holdout": {
+        "rows": 77,
+        "start": "2019-03-06",
+        "end": "2019-05-21"
+      },
+      "validation": {
+        "rmse": 2763.1971924669706,
+        "mae": 2487.9596956422106,
+        "mape": 1623.7474316627465,
+        "bias_pct": 413.9183321669642,
+        "n": 77,
+        "baseline_rmse": 3528.9179872641366,
+        "baseline_mape": 1962.3409835079901
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 3552.7255527079606,
+          "mae": 2929.2505922712103,
+          "mape": 1482.4384677928465,
+          "bias_pct": 467.0093062278798,
+          "n": 77
+        },
+        "random_forest": {
+          "rmse": 2763.1971924669706,
+          "mae": 2487.9596956422106,
+          "mape": 1623.7474316627465,
+          "bias_pct": 413.9183321669642,
+          "n": 77
+        },
+        "gradient_boosting": {
+          "rmse": 3357.315685141401,
+          "mae": 2843.695352792,
+          "mape": 1998.0484857428455,
+          "bias_pct": 473.46399386807104,
+          "n": 77
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 3528.9179872641366,
+          "mae": 2516.1288311688304,
+          "mape": 1962.3409835079901,
+          "bias_pct": 248.30925658574944,
+          "n": 77
+        },
+        "seasonal_naive": {
+          "rmse": 4510.018917352412,
+          "mae": 4155.475194805194,
+          "mape": 2606.5986846472624,
+          "bias_pct": 529.8252578661462,
+          "n": 77
+        }
+      }
+    },
+    "portugal": {
+      "model": "random_forest",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-portugal-1_0.joblib",
+      "train_rows": 492,
+      "train_start": "2018-02-26",
+      "train_end": "2019-07-02",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-04-04",
+        "end": "2019-07-02"
+      },
+      "validation": {
+        "rmse": 3902.409120410102,
+        "mae": 2470.956689703397,
+        "mape": 105.3973879245637,
+        "bias_pct": -88.32369242792085,
+        "n": 90,
+        "baseline_rmse": 5416.277519308092,
+        "baseline_mape": 1466.5446715162975
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 3996.097942126013,
+          "mae": 2511.3637876129064,
+          "mape": 92.66748164292052,
+          "bias_pct": -97.33471299857442,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 3902.409120410102,
+          "mae": 2470.956689703397,
+          "mape": 105.3973879245637,
+          "bias_pct": -88.32369242792085,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 3946.920236298951,
+          "mae": 2437.097452135371,
+          "mape": 64.13996281458782,
+          "bias_pct": -93.38607944846402,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 5416.277519308092,
+          "mae": 4493.140444444444,
+          "mape": 1466.5446715162975,
+          "bias_pct": 1.9059995294371923,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 3930.1723333855075,
+          "mae": 2559.6002222222223,
+          "mape": 144.64409897796673,
+          "bias_pct": -88.29853997374323,
+          "n": 90
+        }
+      }
+    },
+    "singapore": {
+      "model": "gradient_boosting",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-singapore-1_0.joblib",
+      "train_rows": 329,
+      "train_start": "2018-07-23",
+      "train_end": "2019-06-16",
+      "holdout": {
+        "rows": 82,
+        "start": "2019-03-27",
+        "end": "2019-06-16"
+      },
+      "validation": {
+        "rmse": 1330.6468176772735,
+        "mae": 165.67721195565204,
+        "mape": 38.43172263414871,
+        "bias_pct": -18.30538189564584,
+        "n": 82,
+        "baseline_rmse": 8151.604517563533,
+        "baseline_mape": 1265.268115375596
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 121618.5446082582,
+          "mae": 91302.87868861978,
+          "mape": 8588.203345129315,
+          "bias_pct": 10036.461251675846,
+          "n": 82
+        },
+        "random_forest": {
+          "rmse": 1374.8989924872542,
+          "mae": 204.86190650207413,
+          "mape": 41.69456458528141,
+          "bias_pct": -22.6348294380664,
+          "n": 82
+        },
+        "gradient_boosting": {
+          "rmse": 1330.6468176772735,
+          "mae": 165.67721195565204,
+          "mape": 38.43172263414871,
+          "bias_pct": -18.30538189564584,
+          "n": 82
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 8151.604517563533,
+          "mae": 5405.469390243903,
+          "mape": 1265.268115375596,
+          "bias_pct": 397.58549532075614,
+          "n": 82
+        },
+        "seasonal_naive": {
+          "rmse": 8037.478252861373,
+          "mae": 5257.215121951221,
+          "mape": 1265.268115375596,
+          "bias_pct": 381.20514363133043,
+          "n": 82
+        }
+      }
+    },
+    "netherlands": {
+      "model": "gradient_boosting",
+      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-netherlands-1_0.joblib",
+      "train_rows": 477,
+      "train_start": "2018-02-27",
+      "train_end": "2019-06-18",
+      "holdout": {
+        "rows": 90,
+        "start": "2019-03-21",
+        "end": "2019-06-18"
+      },
+      "validation": {
+        "rmse": 261.0071525985722,
+        "mae": 228.44500997874027,
+        "mape": 186.45253833821377,
+        "bias_pct": -11.659082527455325,
+        "n": 90,
+        "baseline_rmse": 371.8627829305978,
+        "baseline_mape": 231.2793035414216
+      },
+      "candidates": {
+        "ridge": {
+          "rmse": 287.9968279293444,
+          "mae": 239.31033180301282,
+          "mape": 245.59127881209957,
+          "bias_pct": 45.261606847753924,
+          "n": 90
+        },
+        "random_forest": {
+          "rmse": 281.92802458817954,
+          "mae": 247.14825391915187,
+          "mape": 180.80634785882327,
+          "bias_pct": -19.048746832301685,
+          "n": 90
+        },
+        "gradient_boosting": {
+          "rmse": 261.0071525985722,
+          "mae": 228.44500997874027,
+          "mape": 186.45253833821377,
+          "bias_pct": -11.659082527455325,
+          "n": 90
+        }
+      },
+      "baselines": {
+        "naive_last_30": {
+          "rmse": 371.8627829305978,
+          "mae": 287.30422222222217,
+          "mape": 231.2793035414216,
+          "bias_pct": -14.791400858936354,
+          "n": 90
+        },
+        "seasonal_naive": {
+          "rmse": 400.86008762409864,
+          "mae": 312.0676666666667,
+          "mape": 349.2117594728707,
+          "bias_pct": 29.660432488728635,
+          "n": 90
+        }
+      }
+    }
+  }
+}

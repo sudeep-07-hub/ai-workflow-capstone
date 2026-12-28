@@ -1,0 +1,106 @@
+{
+  "series": "all",
+  "holdout": {
+    "rows": 90,
+    "start": "2019-04-04",
+    "end": "2019-07-02"
+  },
+  "experiments": [
+    {
+      "name": "baseline_naive_last_30",
+      "family": "baseline",
+      "change": "repeat the previous 30 days",
+      "holdout_rmse": 28589.13,
+      "holdout_mape": 13.54,
+      "holdout_bias_pct": -4.12
+    },
+    {
+      "name": "baseline_seasonal_naive",
+      "family": "baseline",
+      "change": "same 30-day window one year earlier",
+      "holdout_rmse": 52053.03,
+      "holdout_mape": 25.51,
+      "holdout_bias_pct": -11.16
+    },
+    {
+      "name": "candidate_ridge",
+      "family": "ridge",
+      "change": "full feature set, level target",
+      "holdout_rmse": 82441.02,
+      "holdout_mape": 40.25,
+      "holdout_bias_pct": -40.64
+    },
+    {
+      "name": "candidate_random_forest",
+      "family": "random_forest",
+      "change": "full feature set, level target",
+      "holdout_rmse": 45534.0,
+      "holdout_mape": 21.62,
+      "holdout_bias_pct": -18.23
+    },
+    {
+      "name": "candidate_gradient_boosting",
+      "family": "gradient_boosting",
+      "change": "full feature set, level target",
+      "holdout_rmse": 54325.06,
+      "holdout_mape": 25.59,
+      "holdout_bias_pct": -25.79
+    },
+    {
+      "name": "rf_delta_target",
+      "family": "random_forest",
+      "change": "target transformed to revenue minus the previous 30 days",
+      "holdout_rmse": 31451.79,
+      "holdout_mape": 14.6,
+      "holdout_bias_pct": -12.6
+    },
+    {
+      "name": "rf_log_target",
+      "family": "random_forest",
+      "change": "target transformed with log1p",
+      "holdout_rmse": 48776.71,
+      "holdout_mape": 23.08,
+      "holdout_bias_pct": -21.96
+    },
+    {
+      "name": "rf_momentum_features",
+      "family": "random_forest",
+      "change": "added 7/30 momentum, 30/60 momentum and year-over-year ratio features",
+      "holdout_rmse": 31578.13,
+      "holdout_mape": 15.22,
+      "holdout_bias_pct": -15.29
+    },
+    {
+      "name": "gb_momentum_features",
+      "family": "gradient_boosting",
+      "change": "added 7/30 momentum, 30/60 momentum and year-over-year ratio features",
+      "holdout_rmse": 54492.78,
+      "holdout_mape": 26.47,
+      "holdout_bias_pct": -27.02
+    },
+    {
+      "name": "random_forest_expanded_windows",
+      "family": "random_forest",
+      "change": "lookback windows include a trailing 180-day revenue sum",
+      "holdout_rmse": 50655.66,
+      "holdout_mape": 25.31,
+      "holdout_bias_pct": -25.94
+    },
+    {
+      "name": "gradient_boosting_expanded_windows",
+      "family": "gradient_boosting",
+      "change": "lookback windows include a trailing 180-day revenue sum",
+      "holdout_rmse": 48568.48,
+      "holdout_mape": 24.48,
+      "holdout_bias_pct": -25.03
+    },
+    {
+      "name": "ensemble_mean_ridge_rf_gb",
+      "family": "ensemble",
+      "change": "unweighted mean of the three candidate predictions",
+      "holdout_rmse": 59060.47,
+      "holdout_mape": 28.69,
+      "holdout_bias_pct": -28.22
+    }
+  ]
+}
