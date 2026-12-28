@@ -203,3 +203,7 @@ Model artifacts (`models/`), logs (`logs/`) and the daily cache
 * Docker is not installed in the authoring environment, so the image build was
   not run locally; the commands in the Dockerfile are the locally verified
   ones. The GitHub Actions workflow runs the same tests on every push/PR.
+
+## License
+
+MIT — see [`LICENSE`](LICENSE).
