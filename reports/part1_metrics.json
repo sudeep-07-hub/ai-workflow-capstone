@@ -1,0 +1,205 @@
+{
+  "dataset": {
+    "source": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/cs-train",
+    "files": 21,
+    "files_list": [
+      "invoices-2017-11.json",
+      "invoices-2017-12.json",
+      "invoices-2018-01.json",
+      "invoices-2018-02.json",
+      "invoices-2018-03.json",
+      "invoices-2018-04.json",
+      "invoices-2018-05.json",
+      "invoices-2018-06.json",
+      "invoices-2018-07.json",
+      "invoices-2018-08.json",
+      "invoices-2018-09.json",
+      "invoices-2018-10.json",
+      "invoices-2018-11.json",
+      "invoices-2018-12.json",
+      "invoices-2019-01.json",
+      "invoices-2019-02.json",
+      "invoices-2019-03.json",
+      "invoices-2019-04.json",
+      "invoices-2019-05.json",
+      "invoices-2019-06.json",
+      "invoices-2019-07.json"
+    ],
+    "rows": 815011,
+    "first_date": "2017-11-28",
+    "last_date": "2019-07-31",
+    "calendar_days": 611,
+    "months": 21,
+    "countries": 43,
+    "customers": 5225,
+    "invoices": 42646,
+    "streams": 5006
+  },
+  "revenue": {
+    "total": 3914197.37,
+    "mean_daily": 6406.22,
+    "median_daily": 5023.55,
+    "max_daily": 170304.18,
+    "max_daily_date": "2018-12-04",
+    "min_daily": -44990.05,
+    "mean_monthly": 186390.35,
+    "best_month": "2018-12",
+    "best_month_revenue": 365051.56,
+    "worst_month": "2017-11",
+    "worst_month_revenue": 41152.75
+  },
+  "monthly_revenue": [
+    {
+      "month": "2017-11",
+      "revenue": 41152.75
+    },
+    {
+      "month": "2017-12",
+      "revenue": 157155.01
+    },
+    {
+      "month": "2018-01",
+      "revenue": 183680.39
+    },
+    {
+      "month": "2018-02",
+      "revenue": 116345.37
+    },
+    {
+      "month": "2018-03",
+      "revenue": 257428.44
+    },
+    {
+      "month": "2018-04",
+      "revenue": 116642.34
+    },
+    {
+      "month": "2018-05",
+      "revenue": 155748.79
+    },
+    {
+      "month": "2018-06",
+      "revenue": 229099.44
+    },
+    {
+      "month": "2018-07",
+      "revenue": 108378.73
+    },
+    {
+      "month": "2018-08",
+      "revenue": 156605.0
+    },
+    {
+      "month": "2018-09",
+      "revenue": 222500.98
+    },
+    {
+      "month": "2018-10",
+      "revenue": 279360.78
+    },
+    {
+      "month": "2018-11",
+      "revenue": 335170.91
+    },
+    {
+      "month": "2018-12",
+      "revenue": 365051.56
+    },
+    {
+      "month": "2019-01",
+      "revenue": 188110.66
+    },
+    {
+      "month": "2019-02",
+      "revenue": 128476.94
+    },
+    {
+      "month": "2019-03",
+      "revenue": 161572.99
+    },
+    {
+      "month": "2019-04",
+      "revenue": 152566.45
+    },
+    {
+      "month": "2019-05",
+      "revenue": 176966.13
+    },
+    {
+      "month": "2019-06",
+      "revenue": 189927.25
+    },
+    {
+      "month": "2019-07",
+      "revenue": 192256.44
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "United Kingdom",
+      "revenue": 3521513.5,
+      "share_pct": 89.97
+    },
+    {
+      "country": "EIRE",
+      "revenue": 107069.21,
+      "share_pct": 2.74
+    },
+    {
+      "country": "Germany",
+      "revenue": 49271.82,
+      "share_pct": 1.26
+    },
+    {
+      "country": "France",
+      "revenue": 40565.14,
+      "share_pct": 1.04
+    },
+    {
+      "country": "Norway",
+      "revenue": 38494.75,
+      "share_pct": 0.98
+    },
+    {
+      "country": "Spain",
+      "revenue": 16040.99,
+      "share_pct": 0.41
+    },
+    {
+      "country": "Hong Kong",
+      "revenue": 14452.57,
+      "share_pct": 0.37
+    },
+    {
+      "country": "Portugal",
+      "revenue": 13528.67,
+      "share_pct": 0.35
+    },
+    {
+      "country": "Singapore",
+      "revenue": 13175.92,
+      "share_pct": 0.34
+    },
+    {
+      "country": "Netherlands",
+      "revenue": 12322.8,
+      "share_pct": 0.31
+    }
+  ],
+  "top10_share_pct": 97.76,
+  "weekday_mean_revenue": {
+    "Mon": 7905.76,
+    "Tue": 10581.78,
+    "Wed": 6622.78,
+    "Thu": 8309.08,
+    "Fri": 7710.05,
+    "Sat": 16.59,
+    "Sun": 3646.98
+  },
+  "daily_correlations": {
+    "purchases": 0.525,
+    "unique_invoices": 0.404,
+    "unique_streams": 0.422,
+    "total_views": 0.482
+  }
+}
