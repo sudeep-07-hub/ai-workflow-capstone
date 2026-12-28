@@ -1,0 +1,17 @@
+# Keep the build context small: never send local artefacts or VCS data.
+.git
+.gitignore
+.venv/
+aavail-venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+models/
+models_test/
+logs/
+logs_test/
+tests/_output/
+data/cache/
+.DS_Store

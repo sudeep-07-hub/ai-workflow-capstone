@@ -1,6 +1,6 @@
 {
   "dataset": {
-    "source": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/cs-train",
+    "source": "cs-train",
     "files": 21,
     "files_list": [
       "invoices-2017-11.json",

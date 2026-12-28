@@ -57,6 +57,15 @@ def _resolve_model_dir(model_dir: str | Path | None) -> Path:
     return Path(model_dir) if model_dir is not None else config.model_dir()
 
 
+def _display_path(path: str | Path) -> str:
+    """Path relative to the repository when possible (keeps reports portable)."""
+    path = Path(path)
+    try:
+        return str(path.resolve().relative_to(config.REPO_ROOT))
+    except (ValueError, OSError):
+        return str(path)
+
+
 # --------------------------------------------------------------------------- #
 # estimators, baselines and metrics
 # --------------------------------------------------------------------------- #
@@ -383,7 +392,7 @@ def model_train(
         )
         summary[sid] = {
             "model": bundle["model_name"],
-            "artifact": str(artifact),
+            "artifact": _display_path(artifact),
             "train_rows": bundle["train_rows"],
             "train_start": bundle["train_start"],
             "train_end": bundle["train_end"],
@@ -404,8 +413,8 @@ def model_train(
         "model_version": config.MODEL_VERSION,
         "version_note": config.MODEL_VERSION_NOTE,
         "test": test,
-        "data_dir": str(data_dir),
-        "model_dir": str(target_dir),
+        "data_dir": _display_path(data_dir),
+        "model_dir": _display_path(target_dir),
         "runtime": format_runtime(time.time() - started),
         "series": summary,
     }

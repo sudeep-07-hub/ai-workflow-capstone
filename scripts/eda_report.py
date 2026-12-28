@@ -143,7 +143,7 @@ def build_eda(reports: Path | None = None) -> dict:
 
     metrics = {
         "dataset": {
-            "source": str(data_dir),
+            "source": data_dir.name,
             "files": len(file_names),
             "files_list": file_names,
             "rows": int(len(raw)),

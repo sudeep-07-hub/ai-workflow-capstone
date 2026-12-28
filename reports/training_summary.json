@@ -1,15 +1,15 @@
 {
-  "trained_at": "2026-12-28T16:19:35+00:00",
+  "trained_at": "2026-12-28T16:34:48+00:00",
   "model_version": "1.0",
   "version_note": "AAVAIL 30-day-ahead monthly revenue forecaster",
   "test": false,
-  "data_dir": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/cs-train",
-  "model_dir": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models",
+  "data_dir": "cs-train",
+  "model_dir": "models",
   "runtime": "000:00:11",
   "series": {
     "all": {
       "model": "random_forest",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-all-1_0.joblib",
+      "artifact": "models/sl-all-1_0.joblib",
       "train_rows": 492,
       "train_start": "2018-02-26",
       "train_end": "2019-07-02",
@@ -69,7 +69,7 @@
     },
     "united_kingdom": {
       "model": "random_forest",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-united_kingdom-1_0.joblib",
+      "artifact": "models/sl-united_kingdom-1_0.joblib",
       "train_rows": 492,
       "train_start": "2018-02-26",
       "train_end": "2019-07-02",
@@ -129,7 +129,7 @@
     },
     "eire": {
       "model": "gradient_boosting",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-eire-1_0.joblib",
+      "artifact": "models/sl-eire-1_0.joblib",
       "train_rows": 489,
       "train_start": "2018-02-26",
       "train_end": "2019-06-29",
@@ -189,7 +189,7 @@
     },
     "germany": {
       "model": "ridge",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-germany-1_0.joblib",
+      "artifact": "models/sl-germany-1_0.joblib",
       "train_rows": 492,
       "train_start": "2018-02-26",
       "train_end": "2019-07-02",
@@ -249,7 +249,7 @@
     },
     "france": {
       "model": "random_forest",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-france-1_0.joblib",
+      "artifact": "models/sl-france-1_0.joblib",
       "train_rows": 492,
       "train_start": "2018-02-26",
       "train_end": "2019-07-02",
@@ -309,7 +309,7 @@
     },
     "norway": {
       "model": "random_forest",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-norway-1_0.joblib",
+      "artifact": "models/sl-norway-1_0.joblib",
       "train_rows": 474,
       "train_start": "2018-03-04",
       "train_end": "2019-06-20",
@@ -369,7 +369,7 @@
     },
     "spain": {
       "model": "ridge",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-spain-1_0.joblib",
+      "artifact": "models/sl-spain-1_0.joblib",
       "train_rows": 484,
       "train_start": "2018-02-28",
       "train_end": "2019-06-26",
@@ -429,7 +429,7 @@
     },
     "hong_kong": {
       "model": "random_forest",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-hong_kong-1_0.joblib",
+      "artifact": "models/sl-hong_kong-1_0.joblib",
       "train_rows": 309,
       "train_start": "2018-07-17",
       "train_end": "2019-05-21",
@@ -489,7 +489,7 @@
     },
     "portugal": {
       "model": "random_forest",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-portugal-1_0.joblib",
+      "artifact": "models/sl-portugal-1_0.joblib",
       "train_rows": 492,
       "train_start": "2018-02-26",
       "train_end": "2019-07-02",
@@ -549,7 +549,7 @@
     },
     "singapore": {
       "model": "gradient_boosting",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-singapore-1_0.joblib",
+      "artifact": "models/sl-singapore-1_0.joblib",
       "train_rows": 329,
       "train_start": "2018-07-23",
       "train_end": "2019-06-16",
@@ -609,7 +609,7 @@
     },
     "netherlands": {
       "model": "gradient_boosting",
-      "artifact": "/Users/sukesh/Desktop/command_code_chat/ai_workflow_capstone/models/sl-netherlands-1_0.joblib",
+      "artifact": "models/sl-netherlands-1_0.joblib",
       "train_rows": 477,
       "train_start": "2018-02-27",
       "train_end": "2019-06-18",
